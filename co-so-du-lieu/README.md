@@ -1,14 +1,14 @@
 # Cơ sở dữ liệu
 
-[← Về trang giới thiệu](../README.md)
+[← SotekFin](../README.md) &nbsp;|&nbsp; [File gốc (draw.io)](erd.drawio)
 
-Cơ sở dữ liệu của app khách hàng: 31 bảng, 34 quan hệ. Sơ đồ sửa được nằm ở [erd.drawio](erd.drawio).
+31 bảng, 34 quan hệ.
 
-**ERD tổng quan**, mức khái niệm: có những thực thể nào, liên quan với nhau thế nào.
+**ERD tổng quan (mức khái niệm)**
 
 ![ERD tổng quan](erd-tong-quan.png)
 
-**ERD chi tiết**, mức vật lý: bảng, cột, kiểu dữ liệu, khóa.
+**ERD chi tiết (mức vật lý)**
 
 ![ERD chi tiết](erd-chi-tiet.png)
 

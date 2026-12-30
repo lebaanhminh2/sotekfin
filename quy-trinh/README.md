@@ -1,8 +1,8 @@
-# Quy trình hiện tại
+# Quy trình nghiệp vụ
 
-[← Về trang giới thiệu](../README.md)
+[← SotekFin](../README.md)
 
-Năm quy trình cho vay của công ty, từ lúc tìm khách đến khi khách nhận tiền, vẽ theo BPMN. Bấm vào hình để phóng to.
+Năm quy trình hiện tại của SmartSotek, mô hình hóa bằng BPMN.
 
 | Quy trình | Bên tham gia |
 |---|---|
@@ -14,22 +14,32 @@ Năm quy trình cho vay của công ty, từ lúc tìm khách đến khi khách 
 
 ## 1. Bán hàng trực tiếp
 
+Direct Sale tư vấn, thu hồ sơ và nhập thông tin cơ bản lên BPM. Data Entry đối chiếu, nhập phần còn lại hoặc trả hồ sơ về để bổ sung.
+
 ![Quy trình bán hàng trực tiếp](1-ban-hang-truc-tiep.png)
 
 ## 2. Bán hàng telesale
+
+Sau khi khách hàng đồng ý vay, Courier đến lấy hồ sơ và gửi về cho Telesale nhập lên BPM.
 
 ![Quy trình bán hàng telesale](2-ban-hang-telesale.png)
 
 ## 3. Báo cáo telesale
 
+Danh sách khách hàng được phân từ Trưởng phòng xuống Telesale vào đầu ngày. Kết quả cuộc gọi được tổng hợp ngược lại vào cuối ngày.
+
 ![Quy trình báo cáo telesale](3-bao-cao-telesale.png)
 
 ## 4. Thẩm định, phê duyệt
+
+Cán bộ thẩm định tra cứu CIC và gọi điện cho khách hàng. Trường hợp có rủi ro được chuyển sang thẩm định địa bàn trước khi phê duyệt.
 
 ![Quy trình thẩm định, phê duyệt](4-tham-dinh-phe-duyet.png)
 
 ## 5. Giải ngân
 
+Khoản vay được chuyển khoản hoặc chi tiền mặt tại đại lý. Hồ sơ quá 15 ngày kể từ ngày duyệt mà chưa giải ngân thì bị hủy.
+
 ![Quy trình giải ngân](5-giai-ngan.png)
 
-File gốc, mở bằng draw.io: [sotekfin-5-quy-trinh.drawio](sotekfin-5-quy-trinh.drawio)
+File gốc (draw.io): [sotekfin-5-quy-trinh.drawio](sotekfin-5-quy-trinh.drawio)
