@@ -2,13 +2,15 @@
 
 [← Về trang giới thiệu](../README.md)
 
-| Phần | Nội dung | Số trang |
-|---|---|---|
-| [1. Thông tin chung và cơ sở dữ liệu](SRS_1-thong-tin-chung-va-co-so-du-lieu.pdf) | Quy tắc chung, danh sách 11 chức năng, ERD và 31 bảng dữ liệu | 42 |
-| [2. Đăng nhập](SRS_2-dang-nhap.pdf) | Mô tả màn hình, 4 flowchart, 7 API | 37 |
-| [3. Đăng ký khoản vay](SRS_3-dang-ky-khoan-vay.pdf) | Mô tả màn hình, 7 flowchart, 11 API | 62 |
+### [Đọc tài liệu (PDF, 141 trang)](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf)
 
-Tải bản đầy đủ 141 trang: [PDF](SRS_SotekFin.pdf?raw=1), [Word](SRS_SotekFin.docx?raw=1)
+| Mục | Nội dung | Từ trang |
+|---|---|---|
+| [1 đến 3. Thông tin chung và cơ sở dữ liệu](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf#page=4) | Quy tắc chung, danh sách 11 chức năng, ERD và 31 bảng dữ liệu | 4 |
+| [4. Đăng nhập](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf#page=43) | Mô tả màn hình, 4 flowchart, 7 API | 43 |
+| [5. Đăng ký khoản vay](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf#page=80) | Mô tả màn hình, 7 flowchart, 11 API | 80 |
+
+Bản Word: [tải về](SRS_SotekFin.docx?raw=1)
 
 Mỗi chức năng được đặc tả theo bốn phần:
 
