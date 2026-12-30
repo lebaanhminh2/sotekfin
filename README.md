@@ -2,7 +2,7 @@
 
 **Ứng dụng vay tiêu dùng dành cho khách hàng cá nhân**
 
-[Mở prototype](https://sotekfin-prototype.vercel.app) &nbsp;|&nbsp; [Đọc SRS](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf) &nbsp;|&nbsp; [Quy trình BPMN](quy-trinh/README.md) &nbsp;|&nbsp; [Cơ sở dữ liệu](co-so-du-lieu/README.md)
+[Quy trình BPMN](quy-trinh/README.md) &nbsp;|&nbsp; [Prototype](https://sotekfin-prototype.vercel.app) &nbsp;|&nbsp; [SRS](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf)
 
 ![Các màn hình chính của SotekFin](prototype/man-chinh.png)
 
@@ -35,8 +35,6 @@ Năm quy trình hiện tại được mô hình hóa bằng BPMN: bán hàng tr�
 
 ![Quy trình thẩm định, phê duyệt](quy-trinh/4-tham-dinh-phe-duyet.png)
 
-[Xem năm quy trình](quy-trinh/README.md)
-
 ## 2. Prototype
 
 248 màn hình cho 11 chức năng, thao tác được trên trình duyệt, bao gồm các trường hợp lỗi và ngoại lệ.
@@ -49,7 +47,7 @@ Năm quy trình hiện tại được mô hình hóa bằng BPMN: bán hàng tr�
 
 ![Luồng theo dõi hồ sơ, ký hợp đồng và nhận tiền](prototype/theo-doi-nhan-tien.png)
 
-[Mở prototype](https://sotekfin-prototype.vercel.app) &nbsp;|&nbsp; [Xem theo chức năng](prototype/README.md)
+[Xem màn hình theo chức năng](prototype/README.md)
 
 ## 3. Cơ sở dữ liệu
 
@@ -67,4 +65,4 @@ Năm quy trình hiện tại được mô hình hóa bằng BPMN: bán hàng tr�
 |---|---|
 | ![Flowchart ký online, gửi hồ sơ](srs/flowchart-ky-online-gui-ho-so.png) | ![Sequence diagram API Submit application](srs/sequence-submit-application.png) |
 
-[Đọc SRS (PDF)](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf) &nbsp;|&nbsp; [Mục lục và bản Word](srs/README.md)
+[Xem mục lục SRS](srs/README.md)
