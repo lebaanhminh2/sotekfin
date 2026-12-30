@@ -2,15 +2,13 @@
 
 [← Về trang giới thiệu](../README.md)
 
-### [Đọc tài liệu (PDF, 141 trang)](SRS_SotekFin.pdf)
-
-Bản Word: [SRS_SotekFin.docx](SRS_SotekFin.docx)
-
-| Mục | Nội dung | Trang |
+| Phần | Nội dung | Số trang |
 |---|---|---|
-| 1 đến 3 | Thông tin chung, danh sách 11 chức năng, ERD và 31 bảng dữ liệu | 4 |
-| 4. Đăng nhập | 4 flowchart, 7 API | 43 |
-| 5. Đăng ký khoản vay | 7 flowchart, 11 API | 80 |
+| [1. Thông tin chung và cơ sở dữ liệu](SRS_1-thong-tin-chung-va-co-so-du-lieu.pdf) | Quy tắc chung, danh sách 11 chức năng, ERD và 31 bảng dữ liệu | 42 |
+| [2. Đăng nhập](SRS_2-dang-nhap.pdf) | Mô tả màn hình, 4 flowchart, 7 API | 37 |
+| [3. Đăng ký khoản vay](SRS_3-dang-ky-khoan-vay.pdf) | Mô tả màn hình, 7 flowchart, 11 API | 62 |
+
+Tải bản đầy đủ 141 trang: [PDF](SRS_SotekFin.pdf?raw=1), [Word](SRS_SotekFin.docx?raw=1)
 
 Mỗi chức năng được đặc tả theo bốn phần:
 
