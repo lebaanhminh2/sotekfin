@@ -2,7 +2,9 @@
 
 **Ứng dụng vay tiêu dùng dành cho khách hàng cá nhân**
 
-[Quy trình BPMN](quy-trinh/README.md) &nbsp;|&nbsp; [Prototype](https://sotekfin-prototype.vercel.app) &nbsp;|&nbsp; [SRS](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf)
+| [Quy trình BPMN](quy-trinh/README.md) | [Prototype](https://sotekfin-prototype.vercel.app) | [SRS](https://cdn.jsdelivr.net/gh/lebaanhminh2/sotekfin@main/srs/SRS_SotekFin.pdf) |
+|:-:|:-:|:-:|
+| 5 quy trình nghiệp vụ | 11 chức năng, 248 màn hình | 141 trang |
 
 ![Các màn hình chính của SotekFin](prototype/man-chinh.png)
 
@@ -29,7 +31,7 @@ Khi đội telesale lên tới khoảng 500 người, cách làm này khó kiể
 
 Hệ thống liên quan: BPM, Core, eKYC/OCR, SMS, ngân hàng, đối tác thu chi hộ.
 
-## 1. Quy trình nghiệp vụ
+## 1. Quy trình BPMN
 
 Năm quy trình hiện tại được mô hình hóa bằng BPMN: bán hàng trực tiếp, bán hàng telesale, báo cáo telesale, thẩm định và phê duyệt, giải ngân.
 
@@ -47,22 +49,14 @@ Năm quy trình hiện tại được mô hình hóa bằng BPMN: bán hàng tr�
 
 ![Luồng theo dõi hồ sơ, ký hợp đồng và nhận tiền](prototype/theo-doi-nhan-tien.png)
 
-[Xem màn hình theo chức năng](prototype/README.md)
+## 3. SRS
 
-## 3. Cơ sở dữ liệu
+Tài liệu gồm thiết kế cơ sở dữ liệu (31 bảng, 34 quan hệ) và đặc tả hai chức năng Đăng nhập, Đăng ký khoản vay với 11 flowchart, 18 API.
 
-31 bảng, 34 quan hệ. Tài liệu có ERD mức khái niệm, ERD mức vật lý, mô tả từng cột và ma trận chức năng - bảng dữ liệu.
+**ERD tổng quan**
 
 ![ERD tổng quan](co-so-du-lieu/erd-tong-quan.png)
-
-[Xem ERD chi tiết và mô tả bảng](co-so-du-lieu/README.md)
-
-## 4. Tài liệu đặc tả (SRS)
-
-141 trang. Hai chức năng Đăng nhập và Đăng ký khoản vay được đặc tả đầy đủ với 11 flowchart và 18 API.
 
 | Flowchart: Ký online, gửi hồ sơ | Sequence diagram: API Submit application |
 |---|---|
 | ![Flowchart ký online, gửi hồ sơ](srs/flowchart-ky-online-gui-ho-so.png) | ![Sequence diagram API Submit application](srs/sequence-submit-application.png) |
-
-[Xem mục lục SRS](srs/README.md)
